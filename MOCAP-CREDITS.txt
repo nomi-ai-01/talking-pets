@@ -1,0 +1,1 @@
+Motion capture: mocap.cs.cmu.edu (NSF EIA-0196217), BVH conversion via github.com/una-dinosauria/cmu-mocap
