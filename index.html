@@ -1,13 +1,6 @@
-<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Meri Billi</title>
-<style>
-html,body{margin:0;height:100%;overflow:hidden;background:#9fd3c7;font-family:system-ui,sans-serif;color:#2b2140}
-canvas{display:block;touch-action:none}
-#top,#bot{position:fixed;left:0;right:0;display:flex;gap:8px;padding:12px}
-#top{top:env(safe-area-inset-top)}#bot{bottom:env(safe-area-inset-bottom)}
-.s{flex:1;font-size:13px;font-weight:700}.b{height:10px;background:#fff8;border-radius:9px;overflow:hidden}.b i{display:block;height:100%;background:#2b2140}
-button{flex:1;border:0;border-radius:18px;padding:14px 4px;background:#fff;font:700 15px system-ui;color:#2b2140;box-shadow:0 4px 0 #2b214055}
-#msg{position:fixed;top:70px;width:100%;text-align:center;font-weight:800;font-size:20px}
-</style></head><body>
-<div id="top"></div><div id="msg">Janwar ko tap karo</div>
-<div id="bot"><button data-a="eat">🐟 Khana</button><button data-a="play">🧶 Khel</button><button data-a="sleep">🌙 Neend</button><button data-a="pet">🤚 Pyar</button></div>
-<script src="app.js"></script></body></html>
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Meri Billi</title><meta name="claude:search" content="Meri Billi is a 3D virtual pet cat game. Tap the orange kitten or the buttons to make it talk, wave, dance, eat, sleep and show different expressions in a cosy room."><style>
+html,body{margin:0;height:100%;overflow:hidden;background:#a9dccf;font:800 15px system-ui;color:#2b2140}canvas{display:block;touch-action:none}
+#msg{position:fixed;top:40px;width:100%;text-align:center;font-size:22px}
+#bot{position:fixed;left:0;right:0;bottom:env(safe-area-inset-bottom);display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:10px}
+button{border:0;border-radius:16px;padding:13px 2px;background:#fff;font:700 13px system-ui;color:#2b2140;box-shadow:0 4px 0 #2b214055}
+</style></head><body><div id="msg"></div><div id="bot"></div><script src="app.js"></script></body></html>
